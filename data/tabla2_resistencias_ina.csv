@@ -1,5 +1,0 @@
-resistencia,funcion,valor,instancias_LTspice
-R1,realimentación de U1/U2,10 kΩ,"R1a, R1b"
-Rg,resistencia compartida entre entradas inversoras,200 Ω,Rg
-R2,entradas del restador (U3),10 kΩ,"R2a, R2b"
-R3,realimentación / referencia a tierra del restador,100 kΩ,"R3a, R3b"

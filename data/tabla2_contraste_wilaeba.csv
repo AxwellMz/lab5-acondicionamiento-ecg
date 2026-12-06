@@ -1,0 +1,5 @@
+resistencia_figura2_guia,resistencia_equivalente_wilaeba,valor
+R1,R1 (dos resistencias de realimentación en U1/U2),10 kΩ
+Rg,Rg (resistencia compartida entre entradas inversoras),200 Ω
+R2,R2 (resistencias de entrada del sumador-restador),10 kΩ
+R3,R3 (resistencias de realimentación / referencia a tierra),100 kΩ

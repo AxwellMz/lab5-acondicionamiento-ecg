@@ -4,12 +4,13 @@ Cadena completa de acondicionamiento de ECG del grupo G02, simulada en **LTspice
 
 <p align="center"><img src="esquematico_Lab5_G02.png" width="100%"></p>
 
-> El esquemático se dibujó con [`analysis/render_esquematico.py`](../analysis/render_esquematico.py) a partir de las coordenadas de `Lab5_G02.asc`. Para verlo en LTspice, abrir el `.asc` directamente.
+<p align="center"><sub><b>Figura 2.</b> Esquemático completo simulado en LTspice 26.1.1 (Lab5_G02.asc) con nodos rotulados y directivas.</sub></p>
 
 ## Archivos
 
 | Archivo | Contenido |
 |---|---|
+| [`esquematico_Lab5_G02.png`](esquematico_Lab5_G02.png) | Captura del esquemático en LTspice (Figura 2 del informe) |
 | [`Lab5_G02.asc`](Lab5_G02.asc) | Esquemático (fuentes, INA de 3 op-amps, Sallen-Key, alimentación y directivas) |
 | [`ECG_G02.txt`](ECG_G02.txt) | Fuente PWL: 12 000 muestras (tiempo s, tensión V), paso 0.5 ms, 0–6 s, 64 lpm, pico R ≈ 1 mV. **Debe estar en la misma carpeta que el `.asc`.** |
 | [`Lab5_G02.net`](Lab5_G02.net) | Netlist generada por LTspice |

@@ -157,11 +157,11 @@ def w(nombre, cab, filas):
 w("tabla1_electrodos.csv", ["magnitud", "valor", "unidad", "criterio_guia"], [
     ["V(inp) pico a pico", f"{vinp_pp:.4f}", "V", "≈ 2 V"],
     ["Pico R en V(inp) − V(inm)", f"{vdiff_max_mV:.4f}", "mV", "1.0 – 1.2 mV"]])
-w("tabla2_resistencias_ina.csv", ["resistencia", "funcion", "valor", "instancias_LTspice"], [
-    ["R1", "realimentación de U1/U2", "10 kΩ", "R1a, R1b"],
-    ["Rg", "resistencia compartida entre entradas inversoras", "200 Ω", "Rg"],
-    ["R2", "entradas del restador (U3)", "10 kΩ", "R2a, R2b"],
-    ["R3", "realimentación / referencia a tierra del restador", "100 kΩ", "R3a, R3b"]])
+w("tabla2_contraste_wilaeba.csv", ["resistencia_figura2_guia", "resistencia_equivalente_wilaeba", "valor"], [
+    ["R1", "R1 (dos resistencias de realimentación en U1/U2)", "10 kΩ"],
+    ["Rg", "Rg (resistencia compartida entre entradas inversoras)", "200 Ω"],
+    ["R2", "R2 (resistencias de entrada del sumador-restador)", "10 kΩ"],
+    ["R3", "R3 (resistencias de realimentación / referencia a tierra)", "100 kΩ"]])
 w("tabla3_ina.csv", ["magnitud", "valor", "unidad", "criterio_guia"], [
     ["Vmax_ina", f"{vmax_ina:.4f}", "V", "1.05 – 1.15 V"],
     ["Pico de 1 kHz en la FFT de V(ina)", f"{db1k_ina:.2f}", "dBV (RMS)", "pico aislado en 1 kHz"]])
@@ -174,7 +174,7 @@ w("tabla6_resumen.csv", ["magnitud", "valor", "referencia"], [
     ["RR promedio (s)", f"{rr_mean:.4f}", "—"],
     ["Frecuencia cardiaca medida (lpm)", f"{fc_bpm:.2f}", "Asignada: 64 lpm (Δ = 0.00 lpm)"],
     ["Atenuación del ruido de 1 kHz entre ina y out (dB)", f"{att:.2f}", "Lab 4 a 1000 Hz: −37.14 dB (.tran) / −37.13 dB (.ac)"],
-    ["Cociente Vmax_out / (Gd · 1 mV)", f"{vmax_out/(Gd*1e-3):.4f}", "1 = amplitud ideal sin filtro"]])
+    ["Cociente Vmax_out / (Gd · 1 mV)", f"{vmax_out/(Gd*1e-3):.4f}", "—"]])
 print("[Salida ] Tablas CSV escritas en data/")
 
 # ---------------------------------------------------------------------------

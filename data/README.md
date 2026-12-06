@@ -7,12 +7,12 @@ Todos los datos provienen de la simulación transitoria [`Lab5_G02.asc`](../simu
 | [`Lab5_G02_ondas_1_6s.csv`](Lab5_G02_ondas_1_6s.csv) | `time_s, V_inp_V, V_inm_V, V_diff_V, V_ina_V, V_out_V` · 50 001 filas, cada 100 µs |
 | [`Lab5_G02_FFT_1_6s.csv`](Lab5_G02_FFT_1_6s.csv) | `freq_Hz, FFT_V_ina_dB, FFT_V_out_dB` · 0–5 kHz, resolución 0.2 Hz (N = 262 144, ventana rectangular, magnitud RMS en dBV) |
 | [`resultados_G02.json`](resultados_G02.json) | Parámetros del grupo y todas las mediciones de las Etapas A, B y C |
-| [`tabla1_electrodos.csv`](tabla1_electrodos.csv) | Tabla 1: V(inp) pico a pico y pico R diferencial |
-| [`tabla2_resistencias_ina.csv`](tabla2_resistencias_ina.csv) | Tabla 2: resistencias del amplificador de instrumentación |
-| [`tabla3_ina.csv`](tabla3_ina.csv) | Tabla 3: Vmax_ina y pico de 1 kHz en V(ina) |
-| [`tabla4_out.csv`](tabla4_out.csv) | Tabla 4: Vmax_out y pico de 1 kHz en V(out) |
-| [`tabla5_picos_R.csv`](tabla5_picos_R.csv) | Tabla 5: instantes de los 5 picos R e intervalos RR |
-| [`tabla6_resumen.csv`](tabla6_resumen.csv) | Tabla 6: RR promedio, FC, atenuación y cociente QRS |
+| [`tabla1_electrodos.csv`](tabla1_electrodos.csv) | Tabla 1: señal en los electrodos |
+| [`tabla2_contraste_wilaeba.csv`](tabla2_contraste_wilaeba.csv) | Tabla 2: contraste con el procedimiento de Wilaeba Electrónica |
+| [`tabla3_ina.csv`](tabla3_ina.csv) | Tabla 3: mediciones en el nodo ina |
+| [`tabla4_out.csv`](tabla4_out.csv) | Tabla 4: mediciones en el nodo out |
+| [`tabla5_picos_R.csv`](tabla5_picos_R.csv) | Tabla 5: instantes de los picos R en V(out) |
+| [`tabla6_resumen.csv`](tabla6_resumen.csv) | Tabla 6: resultados derivados |
 
 Las tablas 1 a 6 se regeneran con `python analysis/verificar_resultados.py`.
 
