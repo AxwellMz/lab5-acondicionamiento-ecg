@@ -1,0 +1,3 @@
+magnitud,valor,unidad,criterio_guia
+Vmax_ina,1.1093,V,1.05 – 1.15 V
+Pico de 1 kHz en la FFT de V(ina),-22.94,dBV (RMS),pico aislado en 1 kHz

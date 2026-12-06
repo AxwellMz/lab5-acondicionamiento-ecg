@@ -1,0 +1,5 @@
+magnitud,valor,referencia
+RR promedio (s),0.9375,—
+Frecuencia cardiaca medida (lpm),64.00,Asignada: 64 lpm (Δ = 0.00 lpm)
+Atenuación del ruido de 1 kHz entre ina y out (dB),37.15,Lab 4 a 1000 Hz: −37.14 dB (.tran) / −37.13 dB (.ac)
+Cociente Vmax_out / (Gd · 1 mV),1.0016,1 = amplitud ideal sin filtro

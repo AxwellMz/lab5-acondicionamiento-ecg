@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+# Salidas temporales de LTspice y del script de verificación
+*.tmp
+sim_tmp/
+figuras/
+docs/img/_regeneradas/
+# El .raw sin comprimir (71 MB) se distribuye como Lab5_G02.raw.xz
+simulacion/Lab5_G02.raw

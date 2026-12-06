@@ -1,0 +1,3 @@
+magnitud,valor,unidad,criterio_guia
+Vmax_out,1.0116,V,0.90 – 1.02 V
+Pico de 1 kHz en la FFT de V(out),-60.08,dBV (RMS),≥ 30 dB bajo V(ina)

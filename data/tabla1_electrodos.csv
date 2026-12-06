@@ -1,0 +1,3 @@
+magnitud,valor,unidad,criterio_guia
+V(inp) pico a pico,2.0013,V,≈ 2 V
+Pico R en V(inp) − V(inm),1.0985,mV,1.0 – 1.2 mV
